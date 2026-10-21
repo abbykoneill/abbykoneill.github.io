@@ -714,6 +714,31 @@ section {
   margin: 0;
 }
 
+/* Resources page: category labels need a wider left column than years do. */
+#resources > p {
+  margin-bottom: 1.2em;
+}
+
+#resources .timeline-entry {
+  grid-template-columns: 11.5em auto;
+  margin-bottom: 0.65em;
+}
+
+#resources .timeline-entry + .timeline-entry.group-start {
+  margin-top: 1.4em;
+}
+
+.resource-note {
+  color: #ada496;
+  font-size: 0.9em;
+}
+
+@media (max-width: 850px) {
+  #resources .timeline-entry {
+    grid-template-columns: 6.5em auto;
+  }
+}
+
 /**************************************************/
 /* Blog list. */
 
