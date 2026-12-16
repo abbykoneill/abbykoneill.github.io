@@ -75,13 +75,13 @@
             Multiply that confusion by every institution: education,
             healthcare, finance, politics. Delegating representation
             allows us to allocate our attention to other priorities and
-            navigate these systems at a higher level of abstraction.
+            deal with these systems at a higher level of abstraction.
           </p>
           <p>
             Recently, I listened to an interview with historian Yuval Noah
-            Harari (2026), author of <i>Sapiens</i> and
+            <a href="#ref-harari2026" class="cite">Harari (2026)</a>, author of <i>Sapiens</i> and
             <i>Nexus: A Brief History of Information Networks from the Stone
-            Age to AI</i> (2024). He argues that societies build bureaucracies
+            Age to AI</i> (<a href="#ref-harari2024" class="cite">2024</a>). He argues that societies build bureaucracies
             because their systems grow too complex for any one person to hold
             in their head, and that each new information technology lets that
             complexity grow further. He doesn't think AI is simply the next one
@@ -115,10 +115,9 @@
 
           <h3>Where This Already Happens</h3>
           <p>
-            Before we dive into what this looks like in negotiating with
-            friends or political interest groups, it's worth noting that
-            autonomous agents have been competing on someone else's behalf for
-            decades at scale. In financial markets, everyone is simultaneously
+            Before getting to negotiations with friends or political interest
+            groups: automated agents have already been competing on other
+            people's behalf for decades. In financial markets, everyone is simultaneously
             trying to take value from everyone else. In this case of
             competition, everyone is fighting over the same utility: capital.
           </p>
@@ -130,7 +129,7 @@
             message transmission from 16 milliseconds to 13. Microwave relays,
             which beam signals from tower to tower through open air rather than
             through glass, made that cable obsolete within about two years. For
-            the game-theorists, Budish, Cramton, and Shim (2015) conclude the
+            the game-theorists, <a href="#ref-budish2015" class="cite">Budish, Cramton, and Shim (2015)</a> conclude the
             arms race is a prisoner's dilemma built into the market's design:
             socially wasteful, and ultimately paid for by investors.
           </p>
@@ -139,7 +138,7 @@
             exploiting speed advantages ahead of other investors, IEX
             (Investors Exchange) launched in 2013 with the &ldquo;magic
             shoebox&rdquo;: a 38-mile spool of coiled fiber that adds a
-            350-microsecond delay (SEC, 2016). The delay is deliberately
+            350-microsecond delay (<a href="#ref-sec2016" class="cite">SEC, 2016</a>). The delay is deliberately
             asymmetric. Orders and cancellations arriving from outside travel
             through the coil; IEX's own matching engine, reading direct feeds
             from the other exchanges, does not. When a stock moves somewhere
@@ -152,7 +151,7 @@
             intend to cancel wasn't clearly illegal until Dodd-Frank made it
             so. Michael Coscia became the first person criminally convicted of
             <i>spoofing</i> in 2015, for roughly $1.4 million made over three months
-            (<i>United States v. Coscia</i>, 2015). On appeal he argued that
+            (<a href="#ref-coscia2015" class="cite"><i>United States v. Coscia</i>, 2015</a>). On appeal he argued that
             his cancel-to-execution ratio was no different from hundreds of
             other traders. Where do we draw the line between strategy and
             manipulation?
@@ -166,15 +165,15 @@
             market did buy, until each one hit its own safety limit and
             stopped. They had all picked similar limits, so they all stopped at
             nearly the same moment. With no buyers left, prices fell off a
-            cliff and about a trillion dollars in value vanished (CFTC &amp;
-            SEC, 2010). It came back within twenty minutes, which is the tell:
-            nothing had changed about the companies, only the machines'
-            willingness to trade.
+            cliff and about a trillion dollars in value vanished (<a href="#ref-cftc2010" class="cite">CFTC &amp;
+            SEC, 2010</a>). It came back within twenty minutes. Nothing had
+            changed about the companies, only the machines' willingness to
+            trade.
           </p>
           <p>
-            Every one of those responses changed the system rather than the
-            individual traders: a delay built into an exchange, price bands
-            that halt a stock when it moves too far too fast (SEC, 2012), a new
+            Notice that most of the fixes were to the market, not to the
+            traders: a delay built into an exchange, price bands
+            that halt a stock when it moves too far too fast (<a href="#ref-sec2012" class="cite">SEC, 2012</a>), a new
             criminal category, and algorithms that now have to model other
             algorithms. We may expect similar (and new) failure cases and
             system changes as negotiation agents get deployed.
@@ -189,20 +188,20 @@
             utility functions and preferences that are unknown and complicated.
           </p>
           <p>
-            <i>Mixed-motive</i> environments require agents to navigate both
-            <i>cooperation and competition</i> simultaneously. This makes
-            learning the strategy space of <i>what to say</i> in conversation
-            more complex than in purely cooperative or purely competitive
-            settings. Agents benefit from modeling other agents' beliefs and
-            intentions, since this helps predict future actions and identify
-            opportunities for coordination.
+            Most real negotiations are <i>mixed-motive</i>: you need the other
+            side to cooperate with you while you also compete with them. That
+            makes <i>what to say</i> much harder to figure out than in a game
+            where everyone is purely on the same team or purely against each
+            other. It helps a lot to have a guess about what the other person
+            believes and wants, because that tells you what they're likely to
+            do next and where you might be able to work together.
           </p>
           <p>
-            The canonical example of AI in this setting is CICERO (Bakhtin et
-            al., 2022), Meta's agent for Diplomacy, the world-conquest
+            The canonical example of AI in this setting is CICERO (<a href="#ref-bakhtin2022" class="cite">Bakhtin et
+            al., 2022</a>), Meta's agent for Diplomacy, the world-conquest
             negotiation game. More recent work, though, argues that Diplomacy
             rewards strategy and action far more than it rewards negotiation.
-            Wongkamjan et al. (2024) find that CICERO takes more victories than
+            <a href="#ref-wongkamjan2024" class="cite">Wongkamjan et al. (2024)</a> find that CICERO takes more victories than
             its human counterparts while cooperating less well with them, which
             suggests the talking is not what carries the wins. That makes
             Diplomacy a poor place to study negotiation itself: the benchmark
@@ -214,7 +213,7 @@
             <a href="https://negotiationgame.io/c2c/" target="_blank"
               >Cooperate to Compete (C2C)</a
             >
-            (O'Neill et al., 2026), our team
+            (<a href="#ref-oneill2026" class="cite">O'Neill et al., 2026</a>), our team
             built an environment inspired by Risk and Diplomacy in which
             private negotiation would be more meaningful. Players hold
             asymmetric secret objectives, deals are non-binding, support can be
@@ -252,7 +251,7 @@
             your agent reads and acts on, and it has no reliable way to tell
             the difference between what someone wants and what someone is
             telling it to do. That is what <i>prompt injection</i> takes
-            advantage of. Vaccaro et al. (2026) ran a competition out of MIT
+            advantage of. <a href="#ref-vaccaro2026" class="cite">Vaccaro et al. (2026)</a> ran a competition out of MIT
             where entrants from more than 40 countries designed negotiating
             agents across more than 180,000 negotiations, and injection was one
             of the strategies people used. Maybe this ends up like spoofing,
@@ -260,10 +259,6 @@
             that line would measure, since a market can count orders placed
             against orders filled and a conversation has no equivalent
             number.
-          </p>
-          <p>
-            This is what makes the objective impossible to write down and the
-            problem that much more interesting.
           </p>
 
           <h3>Group Dynamics</h3>
@@ -292,16 +287,16 @@
             may help us find better consensus.
           </p>
           <p>
-            On the flip side of everyone doing better is a subgroup doing
-            better than everyone else. Markets already have a version of this.
+            The less rosy version is a subgroup doing better at everyone
+            else's expense. Markets already have a version of this.
             Pricing algorithms have learned supracompetitive prices in
-            simulation without ever communicating with each other (Calvano et
-            al., 2020), and margins rose in the German retail gasoline market
-            after competing stations adopted pricing software (Assad et al.,
-            2024).
+            simulation without ever communicating with each other (<a href="#ref-calvano2020" class="cite">Calvano et
+            al., 2020</a>), and margins rose in the German retail gasoline market
+            after competing stations adopted pricing software (<a href="#ref-assad2024" class="cite">Assad et al.,
+            2024</a>).
           </p>
           <p>
-            The open problem I keep landing on for coalitions is measurement.
+            The open problem for coalitions, to me, is measurement.
             How can we predict behavior if it depends on which agents talk to
             and work with each other? Theory gives you the <i>stable
             partition</i>, the one no subgroup would rather break off from, but
@@ -329,11 +324,9 @@
             I asked earlier whether we'd rather be represented by an AI or by a
             person, and then set the question aside. In C2C the humans favored
             lower-complexity deals than the language model agents did. I
-            wouldn't call that a settled result, but it points at something
-            worth sitting with. People and agents may come into a negotiation
-            with different needs and preferences, and deciding which of those
-            you want representing you is a huge thing to start thinking
-            about.
+            wouldn't call that a settled result, but it suggests people and
+            agents may come into a negotiation wanting different things, and
+            I don't yet know which of those I'd want representing me.
           </p>
           <p>
             Which brings me back to the insurance plan I skimmed and never
@@ -346,24 +339,24 @@
             But the case I care about more is my agent representing my beliefs
             to my family, or to my friends, or in a high-stakes global
             negotiation. There we would need to know what agents are actually
-            capable of, and where we should let them do the talking. If this
-            works, the win isn't that my agent beats yours. It's that we land
-            on better equilibria than either of us would have reached alone.
-            Which is why the thing I want to study isn't the negotiators. It's
-            the structures we let them negotiate inside, the trust those
-            structures earn, and the society we build around them. That part
-            is still ours to design.
+            capable of, and where we should let them do the talking. What I'd
+            hope for is less my agent beating yours and more the two of them
+            landing somewhere better than we would have on our own. Whether
+            that happens probably depends less on how good the agents are and
+            more on the rules we set for how they talk to each other, which is
+            what I want to spend the next few years studying.
           </p>
 
-          <h3>Sources</h3>
-          <p class="post-footnote">
+          <h3>References</h3>
+          <ul class="references">
+            <li id="ref-assad2024">
             Assad, S., Clark, R., Ershov, D., &amp; Xu, L. (2024). Algorithmic
             pricing and competition: Empirical evidence from the German retail
             gasoline market. <i>Journal of Political Economy, 132</i>(3),
             723&ndash;771.
             <a href="https://doi.org/10.1086/726906" target="_blank">doi</a>
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-bakhtin2022">
             Bakhtin, A., Brown, N., Dinan, E., Farina, G., Flaherty, C., Fried,
             D., Goff, A., Gray, J., Hu, H., Jacob, A. P., Komeili, M., Konath,
             K., Kwon, M., Lerer, A., Lewis, M., Miller, A. H., Mitts, S.,
@@ -372,66 +365,66 @@
             models with strategic reasoning. <i>Science, 378</i>(6624),
             1067&ndash;1074.
             <a href="https://doi.org/10.1126/science.ade9097" target="_blank">doi</a>
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-budish2015">
             Budish, E., Cramton, P., &amp; Shim, J. (2015). The high-frequency
             trading arms race: Frequent batch auctions as a market design
             response. <i>The Quarterly Journal of Economics, 130</i>(4),
             1547&ndash;1621.
             <a href="https://doi.org/10.1093/qje/qjv027" target="_blank">doi</a>
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-calvano2020">
             Calvano, E., Calzolari, G., Denicol&ograve;, V., &amp; Pastorello,
             S. (2020). Artificial intelligence, algorithmic pricing, and
             collusion. <i>American Economic Review, 110</i>(10),
             3267&ndash;3297.
             <a href="https://doi.org/10.1257/aer.20190623" target="_blank">doi</a>
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-cftc2010">
             Commodity Futures Trading Commission &amp; Securities and Exchange
             Commission. (2010, September 30). <i>Findings regarding the market
             events of May 6, 2010: Report of the staffs of the CFTC and SEC to
             the Joint Advisory Committee on Emerging Regulatory Issues.</i>
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-harari2024">
             Harari, Y. N. (2024). <i>Nexus: A brief history of information
             networks from the Stone Age to AI.</i> Random House.
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-harari2026">
             Harari, Y. N. (2026, July 30). <i>The next 50 years: Humanity, AI,
             power</i> [Video]. YouTube.
             <a href="https://www.youtube.com/watch?v=_V_ed5fuexA" target="_blank">link</a>
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-oneill2026">
             O'Neill, A., Zhu, A., Miroyan, M., Norouzi, N., &amp; Gonzalez, J.
             E. (2026). <i>Cooperate to compete: Strategic coordination in
             multi-agent conquest</i> (arXiv:2604.25088). arXiv.
             <a href="https://doi.org/10.48550/arXiv.2604.25088" target="_blank">doi</a>
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-sec2012">
             Securities and Exchange Commission. (2012, May 31). <i>Order
             approving, on a pilot basis, the national market system plan to
             address extraordinary market volatility</i> (Release No.
             34-67091).
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-sec2016">
             Securities and Exchange Commission. (2016, June 17). <i>Order
             granting the application of Investors Exchange, LLC, for
             registration as a national securities exchange</i> (Release No.
             34-78101).
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-coscia2015">
             <i>United States v. Coscia</i>, No. 14-cr-00551 (N.D. Ill. 2015),
             aff'd, 866 F.3d 782 (7th Cir. 2017).
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-vaccaro2026">
             Vaccaro, M., Caosun, M., Ju, H., Aral, S., &amp; Curhan, J. R.
             (2026). Advancing AI negotiations: A large-scale autonomous
             negotiation competition. <i>Proceedings of the National Academy of
             Sciences, 123</i>(23).
             <a href="https://doi.org/10.1073/pnas.2521774123" target="_blank">doi</a>
-          </p>
-          <p class="post-footnote">
+            </li>
+            <li id="ref-wongkamjan2024">
             Wongkamjan, W., Gu, F., Wang, Y., Hermjakob, U., May, J., Stewart,
             B. M., Kummerfeld, J. K., Peskoff, D., &amp; Boyd-Graber, J.
             (2024). More victories, less cooperation: Assessing Cicero's
@@ -440,7 +433,8 @@
             Papers)</i> (pp. 12423&ndash;12441). Association for Computational
             Linguistics.
             <a href="https://aclanthology.org/2024.acl-long.672/" target="_blank">link</a>
-          </p>
+            </li>
+          </ul>
         </div>
       </article>
 

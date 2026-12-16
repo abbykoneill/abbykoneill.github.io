@@ -834,6 +834,38 @@ section {
   font-style: normal;
 }
 
+/* In-text citation that jumps to its entry in the reference list */
+.post-body a.cite {
+  color: inherit;
+  border-bottom: 1px dotted #b5643f;
+}
+
+.post-body a.cite:hover {
+  color: #b5643f;
+  border-bottom-style: solid;
+}
+
+/* Reference list at the end of a post (APA, hanging indent) */
+.references {
+  list-style: none;
+  font-size: 0.85em;
+  line-height: 1.55em;
+  color: #6f6a62;
+}
+
+.references li {
+  padding-left: 2em;
+  text-indent: -2em;
+  margin-bottom: 0.7em;
+  border-radius: 4px;
+  scroll-margin-top: 2em;
+  transition: background-color 0.6s ease;
+}
+
+.references li:target {
+  background: #fdf6ef;
+}
+
 /* Advice-column letter that opens the post */
 .post-letter {
   background: #fdf6ef;
