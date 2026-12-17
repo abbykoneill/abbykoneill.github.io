@@ -715,12 +715,15 @@ section {
 }
 
 /* Resources page: category labels need a wider left column than years do. */
-#resources > p {
+#resources > p,
+#mentors > p {
   margin-bottom: 1.2em;
 }
 
-#resources .timeline-entry {
+#resources .timeline-entry,
+#mentors .timeline-entry {
   grid-template-columns: 11.5em auto;
+  column-gap: 0.75em;
   margin-bottom: 0.65em;
 }
 
