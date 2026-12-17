@@ -737,7 +737,8 @@ section {
 }
 
 @media (max-width: 850px) {
-  #resources .timeline-entry {
+  #resources .timeline-entry,
+  #mentors .timeline-entry {
     grid-template-columns: 6.5em auto;
   }
 }
