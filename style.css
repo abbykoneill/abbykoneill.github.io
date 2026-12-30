@@ -935,6 +935,11 @@ section {
   line-height: 1.2em;
 }
 
+/* Space under the title when there is no tagline */
+.masthead-title + .blog-list {
+  margin-top: 1.4em;
+}
+
 .masthead-tagline {
   text-align: center;
   font-style: italic;
