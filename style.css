@@ -797,6 +797,15 @@ section {
   margin-bottom: 1.25em;
 }
 
+/* Hand-drawn sketch at the top of a post */
+.post-sketch {
+  display: block;
+  width: 100%;
+  max-width: 30em;
+  height: auto;
+  margin: 0.5em 0 1.75em;
+}
+
 .post-body {
   max-width: 46em;
   line-height: 1.7em;
