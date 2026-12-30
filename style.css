@@ -797,13 +797,43 @@ section {
   margin-bottom: 1.25em;
 }
 
-/* Hand-drawn sketch at the top of a post */
-.post-sketch {
+/* Post title written into a hand-drawn sketch: one phrase above each figure */
+.post > h2.sketch-title {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 340px;
+  margin-bottom: 0.2em;
+  font-family: 'Caveat', 'Bradley Hand', cursive;
+  font-weight: 600;
+  line-height: 1;
+  color: #2a2a2a;
+}
+
+.sketch-title img {
   display: block;
   width: 100%;
-  max-width: 30em;
   height: auto;
-  margin: 0.5em 0 1.75em;
+}
+
+.sketch-title .st-see,
+.sketch-title .st-do {
+  white-space: nowrap;
+}
+
+.sketch-title .st-see {
+  display: block;
+  padding-left: 13%;
+  font-size: 29px;
+  font-size: 8.6cqw;
+}
+
+.sketch-title .st-do {
+  position: absolute;
+  left: 62.5%;
+  top: 36.5%;
+  font-size: 21px;
+  font-size: 6.1cqw;
 }
 
 .post-body {
